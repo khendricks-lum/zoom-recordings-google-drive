@@ -1,0 +1,41 @@
+# Zoom to Drive Sync - Git Ignore File
+# Keep sensitive credentials and temporary files out of version control
+
+# Configuration files with credentials
+config.yaml
+google_credentials.json
+
+# Logs
+*.log
+zoom_to_drive.log
+
+# Tracking data
+downloaded_files.json
+
+# Temporary downloads
+temp_downloads/
+*.tmp
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

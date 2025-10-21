@@ -1,0 +1,27 @@
+# Zoom to Google Drive Sync Configuration
+# Copy this file to config.yaml and fill in your credentials
+
+# Zoom API Configuration (Server-to-Server OAuth)
+zoom:
+  account_id: "YOUR_ZOOM_ACCOUNT_ID"
+  client_id: "YOUR_ZOOM_CLIENT_ID"
+  client_secret: "YOUR_ZOOM_CLIENT_SECRET"
+
+# Google Drive Configuration
+google:
+  # Path to your Google service account credentials JSON file
+  credentials_file: "google_credentials.json"
+
+  # Google Drive folder ID where recordings will be saved
+  # To get folder ID: Open folder in Drive, copy ID from URL
+  # Example URL: https://drive.google.com/drive/folders/1a2b3c4d5e6f7g8h9i0j
+  # Folder ID: 1a2b3c4d5e6f7g8h9i0j
+  folder_id: "YOUR_GOOGLE_DRIVE_FOLDER_ID"
+
+# Script Settings
+settings:
+  # Number of days to look back for recordings (default: 7)
+  lookback_days: 7
+
+  # Delete temporary files after upload (recommended: true)
+  delete_temp_files: true
